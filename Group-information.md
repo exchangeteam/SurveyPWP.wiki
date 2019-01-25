@@ -1,4 +1,4 @@
-| **Programmable Web Project** **_Spring 2019_** |  |
+| **Programmable Web Project** | **_Spring 2019_** |
 |---|---|
 | **Group Number** |  |
 | **Project Title** | SurveyPWP |
