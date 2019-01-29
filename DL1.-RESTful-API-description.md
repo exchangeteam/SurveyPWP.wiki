@@ -139,9 +139,14 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: 
+The API basically permits users to create surveys using pre-defined or custom questions and see the results in details. 
 
+SurveyPWP contains a list of questionnairies and a list of users. 
 
+Questionnairies are the entities which is created to get other user's input. Each questionnaire specifies a name, a description, a list of questions, a list of users (users that have the access to the questionnaire) and a result sheet. A question is the entity which is expected from users to answer. A question also specifies a name, a description and an answer box. An answer box is basically the input point for the user. It could have a multichoice, multicheckbox or a string input structure. A result sheet is the entity which a user can display the answered questions with their statistics in details. A questionnaire can have one name, one description, one or more questions, zero or more users and only one result sheet. A question can have only one name, one description and one answer box. An answer box also can have only one structure out of the mentioned three types.
+
+Users are the entities which has a profile and an authorization to create questionnairies. Each user specifies a profile picture, name, surname, location information, basic bio information and a list of activity information. An activity information is either a recently created questionnaire or a recently answered questionnaire. An activity information list contains only the last 30 activites and a user can have only one profile picture, one name, one surname, one location, one bio and one list of activities.
 
 ## API uses
 ---
