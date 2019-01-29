@@ -230,8 +230,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Main concepts and relations | Berke Esmer | Due to 28th January | 
-| Related Work | Mengnanlan Peng | Due to 28th January | 
-| API uses | Zifan Xiao | Due to 28th January | 
+| Main concepts and relations | Berke Esmer | Due to 31st January | 
+| Related Work | Mengnanlan Peng | Due to 31st January | 
+| API uses | Zifan Xiao | Due to 31st January | 
 |||| 
 |||| 
