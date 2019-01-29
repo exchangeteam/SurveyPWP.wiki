@@ -267,10 +267,10 @@ Another example API is survey monkey, which allows users to create questionnaire
 
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-| Main concepts and relations | Berke Esmer | Due to 31st January | 
-| Related Work | Mengnanlan Peng | Due to 31st January | 
-| API uses | Zifan Xiao | Due to 31st January | 
+|**Task** | **Student**|**Estimated time**|**Status**|
+|:------: |:----------:|:----------------:|:----------:|
+| Main concepts and relations | Berke Esmer | Due to 31st January | Done |
+| Related Work | Mengnanlan Peng | Due to 31st January | Done |
+| API uses | Zifan Xiao | Due to 31st January | In progress |
 |||| 
 |||| 
