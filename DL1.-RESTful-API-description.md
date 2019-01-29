@@ -271,6 +271,6 @@ Another example API is survey monkey, which allows users to create questionnaire
 |:------: |:----------:|:----------------:|:----------:|
 | Main concepts and relations | Berke Esmer | Due to 31st January | Done |
 | Related Work | Mengnanlan Peng | Due to 31st January | Done |
-| API uses | Zifan Xiao | Due to 31st January | In progress |
+| API uses | Zifan Xiao | Due to 31st January | Done |
 |||| 
 |||| 
