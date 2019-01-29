@@ -152,6 +152,8 @@ Questionnairies are the entities which is created to get other user's input. Eac
 
 Users are the entities which has a profile and an authorization to create questionnairies. Each user specifies a profile picture, name, surname, location information, basic bio information and a list of activity information. An activity information is either a recently created questionnaire or a recently answered questionnaire. An activity information list contains only the last 30 activites and a user can have only one profile picture, one name, one surname, one location, one bio and one list of activities.
 
+One can view the diagram between relations and concepts by clicking [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline1/relation_diagram.pdf)
+
 ## API uses
 ---
 <details>
