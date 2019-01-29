@@ -91,7 +91,11 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: The Survey PWP Web API offers different functionalities to create questionnaires for a specific topic and collect the opinions of people. The questionnaires can be customized by a user. The questions are accessible to those people who have the correct authentication. Also, the results can be displayed as a textual and graphical analysis, and the results can be pushed to the creators and collectors. So, this API makes it easy and fast to collect and organize data. 
+Some main functionalities:
+1. Generating Questionnaire. This API provides a series of design functions that enable client to generate survey questionnaires automatically after entering the text of their questions. (including good questionnaire format, question type, response area…)
+2. Data Push and Collection. By using post and get, this API enables client to submit answers, commends and feedback to the corresponding website after answering the questions, which means, the data can be transmitted accurately to the corresponding clients.
+
 
 ## Main concepts and relations
 ---
@@ -185,7 +189,19 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: A client is the learning website. And specifically, we could talk about the client from two kinds of users: the staffs and students in the universities.
+As for the teachers, through this API, they could create and release questions on some learning websites as the homework, and collect the answers from students.
+And as for students, though this API, they could finish the homework or tests on some learning website. In addition, they could create and release their own questions to classmates.
+
+Some parts of API this client would use:
+1.	Creating question and answers: which means users could use all of the functions in API to create a good questionnaire. They need to input the text content of the questions and answers, and the API will store these data in the database and return a formed questionnaire. (Including the question index, question type, choice, answering box)
+2.	Automatic scoring: As for some subjective questions, the teacher would also have the answers of the questions, so they just input the correct answers, and the correct answers would be stored into the database. After they receive the answers from students on the website (through data push and collecting API), the data would be stored into the database and be compared with the correct answer. And then the score would be given automatically.
+3.	Data push: After answering the questions, they can upload the data. Through the API, the data will be sent to the designated URL accurately with post, and the data will be stored in the database as a historical record for later viewing. 
+
+Another client is voting system, which is concentrated more on collecting data. So, it would mainly use two parts of this API: Creating questions and Data push and collecting. 
+
+Other clients: some website of hotels, restaurants or supermarket. They use this API for their own official website to create some questionnaires and collect the data, so that they could get some feedbacks or comments from the customers.  
+
 
 
 
@@ -228,7 +244,23 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: So-jump API is an API that resembles the functionality provided by our survey PWP API. This API mainly aims to two types of users: creator and responder. As for creators, this API allows them to design a questionnaire and distribute it to others, and they could get the answers, comments and feedbacks from responders, in addition, the API allows them to check, download and analyze the collected data. And as for responders, this API allows them to search the questionnaires they are interested in and submit their answers and comments.
+
+Some details and examples of the functionality of this API:
+	The login-free interface: which is applicable to the existing user system. Users can directly use all functions of the So-jump by clicking on the questionnaire module in the existing system without registering the So-jump.
+	User-side interface: after the user (who use So-jump to answer the questionnaires) logs in as the responder, he can see a perfect backstage page of the responder, which questionnaires he needs to answer, which questionnaires he has completed, the ranking of his points and so on.
+	Data push API: with this interface, the data submitted by the responder can be pushed to the specified URL in the form of JSON. And as a creator of the questionnaires, you need to provide the URL to receive the data, and write a program on this URL to receive the data. For example, if you specify the URL as http://yourdomain.com/callback, the So-jump will POST the answer in JSON format to the specified URL, and the data will be pushed to the URL address you provide in about 30 seconds.
+	API for Getting Answer Data: Through this interface, the data of all participants’ answer can be obtained directly, including submission serial number, participant name, submission time and submission time.
+
+Type:
+This API use post, get in url to modify and get the data, (for example: functionalities – Data push and Getting answer). 
+
+Example of client:
+Psoas is a well-known housing company, which has its own official website. Tenants can rent apartments in this website rental. So, in order to collect the habits or preference of tenants, (for example, which kind of apartment do they like to live in, noisy place or quiet place?), Psoas could use this API to create a questionnaire and collect the answers from tenants. So, as a client of this API, Psoas needs some API functions such as data push and data collection.
+
+Additional API:
+Another example API is survey monkey, which allows users to create questionnaires and answer the questions. It’s has the similar functionality with So-jump and our API.
+
 
 
 
