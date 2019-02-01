@@ -191,16 +191,16 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: A client is the learning website. And specifically, we could talk about the client from two kinds of users: the staffs and students in the universities.
-As for the teachers, through this API, they could create and release questions on some learning websites as the homework, and collect the answers from students.
-And as for students, though this API, they could finish the homework or tests on some learning website. In addition, they could create and release their own questions to classmates.
+:pencil2: First client is the teaching platform. And specifically, we could talk about two kinds of users in this platform: the teachers and students in the universities.
+For the teachers, through this API, they could create and present questions on the platform as the homework, and collect the answers from students.
+And as for students, through this API, they could finish the homework or tests. In addition, they could create and present their own questions to classmates.
 
-Some parts of API this client would use:
-1.	Creating question and answers: which means users could use all of the functions in API to create a good questionnaire. They need to input the text content of the questions and answers, and the API will store these data in the database and return a formed questionnaire. (Including the question index, question type, choice, answering box)
-2.	Automatic scoring: As for some subjective questions, the teacher would also have the answers of the questions, so they just input the correct answers, and the correct answers would be stored into the database. After they receive the answers from students on the website (through data push and collecting API), the data would be stored into the database and be compared with the correct answer. And then the score would be given automatically.
+Some parts of API which this client would use:
+1.	Creating questions and answers: which means users could use all of the functions in API to create a good questionnaire. They need to type the text content of the questions and answers, and the API will store these data in the database and return a formed questionnaire. (Including the question index, question type, choice, answering box)
+2.	Automatic scoring: As for some objective questions, the teacher would also have the answers of the questions, so they just input the correct answers, and the correct answers would be stored into the database. After they receive the answers from students on the website (through data push and collecting API), the data would be stored into the database and be compared with the correct answers. And then the score would be given automatically.
 3.	Data push: After answering the questions, they can upload the data. Through the API, the data will be sent to the designated URL accurately with post, and the data will be stored in the database as a historical record for later viewing. 
 
-Another client is voting system, which is concentrated more on collecting data. So, it would mainly use two parts of this API: Creating questions and Data push and collecting. 
+Another client is voting system, which concentrates more on collecting data. So, it would mainly use two parts of this API: Creating questions and Data push and collecting. 
 
 Other clients: some website of hotels, restaurants or supermarket. They use this API for their own official website to create some questionnaires and collect the data, so that they could get some feedbacks or comments from the customers.  
 
@@ -255,7 +255,7 @@ Some details and examples of the functionality of this API:
 	API for Getting Answer Data: Through this interface, the data of all participants’ answer can be obtained directly, including submission serial number, participant name, submission time and submission time.
 
 Type:
-This API use post, get in url to modify and get the data, (for example: functionalities – Data push and Getting answer). 
+This API use POST, GET in url to modify and get the data, (for example: functionalities – Data push and Getting answer). 
 
 Example of client:
 Psoas is a well-known housing company, which has its own official website. Tenants can rent apartments in this website rental. So, in order to collect the habits or preference of tenants, (for example, which kind of apartment do they like to live in, noisy place or quiet place?), Psoas could use this API to create a questionnaire and collect the answers from tenants. So, as a client of this API, Psoas needs some API functions such as data push and data collection.
