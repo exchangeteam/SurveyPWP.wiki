@@ -145,11 +145,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: 
-The API basically permits users to create surveys using pre-defined or custom questions and see the results in details. 
+The API basically permits users to create surveys using questions and see the results afterwards. 
 
-SurveyPWP contains a list of questionnairies and a list of users. 
-
-Questionnairies are the entities which is created to get other user's input. Each questionnaire specifies a name, a description, a list of questions and a result sheet. A question is the entity which is expected from users to answer. A question also specifies a name, a description and answers. Answers are basically the input from the users. A result sheet is the entity which a user can display the answers of questions. A questionnaire can have one name, one description, one or more questions and only one result sheet. A question can have only one name, one description and zero or more answers. 
+SurveyPWP contains a list of questionnaires. Questionnaires are the entities which is created to get other user's input. Each questionnaire specifies a name, a description, a list of questions, a result sheet and an access code. A question is the entity which is expected from users to answer. A question also specifies a name, a description and answers. Answers are basically the input from the users. A result sheet is the entity which a user can get the answers of questions. And an access code is a unique code used in accessing a specific questionnaire. A questionnaire can have one name, one description, one or more questions, one access code and only one result sheet. A question can have only one name, one description and zero or more answers. 
 
 One can view the diagram between relations and concepts by clicking [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline1/relation_diagram.pdf)
 
