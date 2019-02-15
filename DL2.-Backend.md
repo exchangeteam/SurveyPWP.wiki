@@ -107,19 +107,42 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*
+
+Table 1:
+
+Name: Questionnaire
+
+Description: This table stores all the questionnaires
+
 ---
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The id of this questionnaire|not null|primary key|
 |Title|String|1-64|The title of the questionnaire|not null|| 
 |Description|String|1-512|The description of the topic of this questionnaire|nullable|| 
----
+
+
+Table 2:
+
+Name: Question
+
+Description: This table stores all the questions, and each question belongs to a specific questionnaire
+
+--- 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The ids of the questions|not null|primary key|
 |questionnaire_id|Integer|1-many|ID of the quesionnaire which this question belong to|nullable|foreign key|
 |Title|String|1-64|The title of the question|not null|| 
 |Description|String|1-512|The extra description of this question|nullable||
+
+
+Table 3:
+
+Name: Answer
+
+Description: This table stores all the answers, and each answer belongs to a specific question 
+
 ---
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -129,6 +152,8 @@ You can get a maximum of 3 points after completing this section.
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+The idagram of relations between models is here: 
 
 ## Database implementation
 ---
