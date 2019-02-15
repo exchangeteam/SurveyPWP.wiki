@@ -291,10 +291,10 @@ In this section you can get a maximum of 2.5 points.
 
 ---
 ## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|**Task** | **Student**|**Estimated time**|**Status**|
+|:------: |:----------:|:----------------:|:----------:|
+| Discussion on database tables | Everybody | 2 hours | Done |
+| Defining the attributes of each element | Everybody | 0.5 hours | Done |
+| Documentation of Database Design | Mengnanlan Peng | 2 hours | In progress |
+| Database Implementation | Everyone | 1 hours | Done |
+| Database Testing | Berke Esmer & Zifan Xiao | 2 hours | In progress |
