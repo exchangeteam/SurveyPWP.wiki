@@ -107,12 +107,11 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*
-
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
+|ID|Integer|1-many|The id of this questionnaire|not null|primary key|
+|Title|String|1-64|The title of the questionnaire|not null|| 
+|Description|String|1-512|The description of the topic of this questionnaire|null|| 
 ||||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
