@@ -117,14 +117,14 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The ids of the questions|not null|primary key|
-|questionnaire_id|Integer|1-many|ID of the quesionnaire which this question belong to|not null|foreign key|
+|questionnaire_id|Integer|1-many|ID of the quesionnaire which this question belong to|nullable|foreign key|
 |Title|String|1-64|The title of the question|not null|| 
 |Description|String|1-512|The extra description of this question|nullable||
 ---
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The ids of the answers|not null|primary key|
-|question_id|Integer|1-many|ID of the quesion which this answer belong to|not null|foreign key|
+|question_id|Integer|1-many|ID of the quesion which this answer belong to|nullable|foreign key|
 |content|String|1-512|The content of the answer|not null|| 
 
 
