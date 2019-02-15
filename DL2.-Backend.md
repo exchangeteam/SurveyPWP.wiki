@@ -107,12 +107,26 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*
+---
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The id of this questionnaire|not null|primary key|
 |Title|String|1-64|The title of the questionnaire|not null|| 
-|Description|String|1-512|The description of the topic of this questionnaire|null|| 
-||||||| 
+|Description|String|1-512|The description of the topic of this questionnaire|nullable|| 
+---
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|ID|Integer|1-many|The ids of the questions|not null|primary key|
+|questionnaire_id|Integer|1-many|ID of the quesionnaire which this question belong to|not null|foreign key|
+|Title|String|1-64|The title of the question|not null|| 
+|Description|String|1-512|The extra description of this question|nullable||
+---
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|ID|Integer|1-many|The ids of the answers|not null|primary key|
+|question_id|Integer|1-many|ID of the quesion which this answer belong to|not null|foreign key|
+|content|String|1-512|The content of the answer|not null|| 
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
