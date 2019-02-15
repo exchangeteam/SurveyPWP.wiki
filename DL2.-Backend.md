@@ -153,7 +153,7 @@ Description: This table stores all the answers, and each answer belongs to a spe
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-The idagram of relations between models is here: 
+The idagram of relations between models is [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline1/relation_diagram.pdf) 
 
 ## Database implementation
 ---
