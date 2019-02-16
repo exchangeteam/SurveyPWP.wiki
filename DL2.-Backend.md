@@ -132,7 +132,7 @@ Description: This table stores all the questions, and each question belongs to a
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The ids of the questions|not null|primary key|
-|questionnaire_id|Integer|1-many|ID of the quesionnaire which this question belong to|nullable|foreign key|
+|questionnaire_id|Integer|1-many|ID of the quesionnaire which this question belong to|nullable|foreign key in Questionnaire|
 |Title|String|1-64|The title of the question|not null|| 
 |Description|String|1-512|The extra description of this question|nullable||
 
@@ -147,7 +147,7 @@ Description: This table stores all the answers, and each answer belongs to a spe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Integer|1-many|The ids of the answers|not null|primary key|
-|question_id|Integer|1-many|ID of the quesion which this answer belong to|nullable|foreign key|
+|question_id|Integer|1-many|ID of the quesion which this answer belong to|nullable|foreign key in Question|
 |content|String|1-512|The content of the answer|not null|| 
 
 
