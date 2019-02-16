@@ -265,7 +265,7 @@ Another example API is survey monkey, which allows users to create questionnaire
 |**Task** | **Student**|**Estimated time**|**Status**|
 |:------: |:----------:|:----------------:|:----------:|
 | Main concepts and relations | Berke Esmer | 3 hours | Done |
-| Related Work | Mengnanlan Peng | 2 hours | Done |
+| Related work | Mengnanlan Peng | 2 hours | Done |
 | API uses | Zifan Xiao | 2 hours | Done |
-| Meeting review | Everybody | 2 hours | Done | 
+| After meeting review | Everybody | 2 hours | Done | 
 |||| 
