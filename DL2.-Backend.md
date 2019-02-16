@@ -299,3 +299,4 @@ In this section you can get a maximum of 2.5 points.
 | Database Implementation | Everyone | 1 hours | Done |
 | Database Documentation | Berke Esmer| 1 hours | Done |
 | Database Testing | Everyone | 4 hours | Done |
+| Database Testing Documentation | Zifan Xiao | 1 hours | Done |
