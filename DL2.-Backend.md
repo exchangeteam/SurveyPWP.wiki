@@ -295,7 +295,7 @@ In this section you can get a maximum of 2.5 points.
 |:------: |:----------:|:----------------:|:----------:|
 | Discussion on database tables | Everybody | 2 hours | Done |
 | Defining the attributes of each element | Everybody | 0.5 hours | Done |
-| Documentation of Database Design & README.md | Mengnanlan Peng | 3 hours | In progress |
+| Documentation of Database Design & README.md | Mengnanlan Peng | 3 hours | Done |
 | Database Implementation | Everyone | 1 hours | Done |
 | Database Documentation | Berke Esmer| 1 hours | Done |
 | Database Testing Implementation | Everyone | 4 hours | Done |
