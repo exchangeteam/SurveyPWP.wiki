@@ -130,6 +130,8 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
+[first version of diagram](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline3/state%20diagram.pdf)
+
 
 
 ## Uniform interface
