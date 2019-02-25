@@ -119,11 +119,9 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 | Questionnaire collection |  /api/questionnaires/  | Get all of the questionnaires |
 | Questionnaire item |  /api/questionnaires/{questionnaire_id}/ | Get one specific questionnaire |
-| Question collection |  /api/questions/  | Get all of the questions |
 | Questions in one questionnaire |  /api/questionnaires/{questionnaire_id}/questions/  | Get all of the questions in one specific questionnaire |
 | Question item |  /api/questionnaires/{questionnaire_id}/questions/{question_id}/  | Get one specific question |
-| Answer collection |  /api/answers/  | Get all of the answers |
-| Answers of one question|  /api/questionnaires/{questionnaire_id}/question/{question_id}/answers/  | Get all of the answers of one specific question|
+| Answers to one question|  /api/questionnaires/{questionnaire_id}/question/{question_id}/answers/  | Get all of the answers of one specific question|
 | Answer item|  /api/questionnaires/{questionnaire_id}/question/{question_id}/answers/{answer_id}  | Get one specific answer|
 
 
@@ -172,11 +170,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Questionnaire collection|X|-|-|X|-| 
+|Questionnaire item|X|X|-|-|X|  
+|Questions in one questionnaire|X|-|-|X|-| 
+|Question item|X|X|-|-|X|  
+|Answer to one quesiton|X|-|-|X|-|  
+|Answer item|X|X|-|-|X|  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
@@ -312,4 +311,4 @@ You can get a maximum of 8 points in this section:
 |||| 
 |||| 
 |||| 
-|||| 
+|||| ## 
