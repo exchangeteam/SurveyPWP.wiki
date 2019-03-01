@@ -147,22 +147,9 @@ Description: This table stores all the answers, and each answer belongs to a spe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|from 1 to  2,147,483,647|The ids of the answers|not null, auto-increment|primary key|
+|userName|String|from 1 to 64 characters|The identifier of the user who answers|not null|
 |question_id|Integer|from 1 to  2,147,483,647|ID of the quesion which this answer belongs to|not null|foreign key in Question|
 |content|String|from 1 to 512 characters|The content of the answer|not null|| 
-
-
-Table 4:
-
-Name: Session
-
-Description: This table stores all the answers instances, and each instance belongs to a specific questionnire.
-
----
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|from 1 to  2,147,483,647|The ids of the instances|not null, auto-increment|primary ke|
-|answer_id|Integer|from 1 to  2,147,483,647|ID of the answer which this answer instance belongs to |not null|foreign key in Answer|
-|questionnaire_id|Integer|from 1 to  2,147,483,647|ID of the quesionnaire which this answer instance belongs to|not null|foreign key in Questionnaire|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -313,3 +300,6 @@ In this section you can get a maximum of 2.5 points.
 | Database Documentation | Berke Esmer| 1 hours | Done |
 | Database Testing Implementation | Everyone | 4 hours | Done |
 | Database Testing Documentation | Zifan Xiao | 1 hours | Done |
+| After meeting discussion | Everyone | 1 hours | Done |
+| Revision on tables | Everyone | 0.5 hours | Done |
+| Adding tests and documentation | Everyone | 1 hours | Done |
