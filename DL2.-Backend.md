@@ -151,6 +151,19 @@ Description: This table stores all the answers, and each answer belongs to a spe
 |content|String|from 1 to 512 characters|The content of the answer|not null|| 
 
 
+Table 4:
+
+Name: Session
+
+Description: This table stores all the answers instances, and each instance belongs to a specific questionnire.
+
+---
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|from 1 to  2,147,483,647|The ids of the instances|not null, auto-increment|primary ke|
+|answer_id|Integer|from 1 to  2,147,483,647|ID of the answer which this answer instance belongs to |not null|foreign key in Answer|
+|questionnaire_id|Integer|from 1 to  2,147,483,647|ID of the quesionnaire which this answer instance belongs to|not null|foreign key in Questionnaire|
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 The diagram of relations between models is [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline2/relations_db.pdf)
