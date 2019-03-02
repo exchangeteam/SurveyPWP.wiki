@@ -175,12 +175,9 @@ ___
 |Questions in one questionnaire|X|-|-|X|-| 
 |Question item|X|X|-|-|X|  
 |Answer to one question|X|-|-|X|-|  
+|Answer item|X|X|-|-|X|   
 |Answers of one user|X|-|-|-|-| 
 |Answers of one user to a specific questionnaire|X|-|-|-|-| 
-|Answer item|X|X|-|-|X|  
-
-:pencil2: *Do not forget to include the sequence diagram*
-
 
 ## API design
 
