@@ -307,7 +307,19 @@ Before concluding any justification, let's define these four properties of REST 
  - **Uniform Interface** : Every API uses the same methods with the same meanings. Those methods are usually called GET, PUT, POST, DELETE and PATCH. In this way, clients wouldn't have to know how each API is expected to get and send information. Already defined methods create a uniform known interface.
  - **Statelessness** : Resource state is a representation that is exchanged between server and client. In this representation, the values of information items belonging to the resource along with the possible future states relations are kept. Statelessness means that, a server never operates based on the information of previous requests and does not store application states. It considers each client requests in isolation. In this manner, client handles the application workflow.
  - **Connectedness** :  Every resource in an API must contain link relations with other resources. There should not be an isolated state in which the client is not able to reach. Connectedness also includes information on how to access to other resources. 
+ 
 
+Now, we can conclude justifications on our API following these rules.
+
+ - Our API currently offers eight resources. Those are about collections, particular objects of an item and statistics. All of the resources of our API can be accessed using their own unique identifier. Thus, they are exposable and have all their own URIs. This makes our API have the _**addressability**_ property.
+ - In order to reach every resource, a client has to use HTTP requests. In our API, method GET is used for retrieving the resource's current state, method POST is used to create new state in collection, method PUT is used to edit a state and method DELETE is used to remove the state from collection. Our API communicates with the clients through predefined _**uniform interface**_.
+ - Our API does not store any state in its databases. It deals with every requests in isolation. Neither previous actions nor possible actions do not affect the behaviour of our API. Thus, our API has _**statelessness**_ property.
+ - Lastly, every resource of our API is connected to other resources through link relations. This is also can be justified using our state diagram. No resources or states are kept isolated from others and one can reach to a state by using the link relations provided by our API. Thus our API also has _**connectedness**_ property. 
+ 
+ 
+ 
+## References: 
+  - Programmable Web Project, Lecture Notes, Spring 2019, [Slide 1](https://lovelace.oulu.fi/file-download/embedded/ohjelmoitava-web/programmable-web-project-spring-2019/pwp-lecture1-pdf/) 
 
 
 ## Resources allocation
