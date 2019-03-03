@@ -301,7 +301,7 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*   
    
-Before concluding any justification, let's define these four properties of REST APIs and give meanings.
+Before concluding any justification, let's define these four properties of REST APIs and give meanings. [1]
 
  - **Addressability** : Each resource in the API can be exposed using its own unique identifier. This unique identifier is called an URI and can be copied, shared and distributed with other clients. If all the resources of an API have an identifier, then we can safely say that it is addressable.
  - **Uniform Interface** : Every API uses the same methods with the same meanings. Those methods are usually called GET, PUT, POST, DELETE and PATCH. In this way, clients wouldn't have to know how each API is expected to get and send information. Already defined methods create a uniform known interface.
@@ -319,7 +319,7 @@ Now, we can conclude justifications on our API following these rules.
  
  
 ## References: 
-  - Programmable Web Project, Lecture Notes, Spring 2019, [Slide 1](https://lovelace.oulu.fi/file-download/embedded/ohjelmoitava-web/programmable-web-project-spring-2019/pwp-lecture1-pdf/) 
+  - [1] Programmable Web Project, Lecture Notes, Spring 2019, [Slide 1](https://lovelace.oulu.fi/file-download/embedded/ohjelmoitava-web/programmable-web-project-spring-2019/pwp-lecture1-pdf/) 
 
 
 ## Resources allocation
