@@ -299,7 +299,14 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*   
+   
+Before concluding any justification, let's define these four properties of REST APIs and give meanings.
+
+ - **Addressability** : Each resource in the API can be exposed using its own unique identifier. This unique identifier is called an URI and can be copied, shared and distributed with other clients. If all the resources of an API have an identifier, then we can safely say that it is addressable.
+ - **Uniform Interface** : Every API uses the same methods with the same meanings. Those methods are usually called GET, PUT, POST, DELETE and PATCH. In this way, clients wouldn't have to know how each API is expected to get and send information. Already defined methods create a uniform known interface.
+ - **Statelessness** : Resource state is a representation that is exchanged between server and client. In this representation, the values of information items belonging to the resource along with the possible future states relations are kept. Statelessness means that, a server never operates based on the information of previous requests and does not store application states. It considers each client requests in isolation. In this manner, client handles the application workflow.
+ - **Connectedness** :  Every resource in an API must contain link relations with other resources. There should not be an isolated state in which the client is not able to reach. Connectedness also includes information on how to access to other resources. 
 
 
 
