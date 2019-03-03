@@ -318,7 +318,7 @@ Now, we can conclude justifications on our API following these rules.
  
  
  
-## References: 
+## References  
   - [1] Programmable Web Project, Lecture Notes, Spring 2019, [Slide 1](https://lovelace.oulu.fi/file-download/embedded/ohjelmoitava-web/programmable-web-project-spring-2019/pwp-lecture1-pdf/) 
 
 
