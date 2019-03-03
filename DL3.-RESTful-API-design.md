@@ -170,14 +170,14 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Questionnaire collection|X|-|-|X|-| 
-|Questionnaire item|X|X|-|-|X|  
-|Questions in one questionnaire|X|-|-|X|-| 
-|Question item|X|X|-|-|X|  
-|Answer to one question|X|-|-|X|-|  
-|Answer item|X|X|-|-|X|   
-|Answers of one user|X|-|-|-|-| 
-|Answers of one user to a specific questionnaire|X|-|-|-|-| 
+|Questionnaire collection|Get a list of all questionnaires in the application|-|-|Create a new questionnaire |-| 
+|Questionnaire item|Get a particular questionnaire instance in the application|Modify a particular questionnaire instance in the application|-|-|Remove a particular questionnaire instance from the application|  
+|Questions in one questionnaire|Get a list of all questions in a questionnaire|-|-|Create a new question for a questionnaire|-| 
+|Question item|Get a particular question instance in a questionnaire|Modify a particular question instance in a questionnaire|-|-|Remove a particular question instance from the questionnaire|  
+|Answer to one question|Get a list of all answers given to a question|-|-|Create a new answer for a question|-|  
+|Answer item|Get a particular answer instance given for a question|Modify a particular answer instance given for a question|-|-|Remove a particular answer instance from the question|   
+|Answers of one user|Get all the saved answers given with a specific username|-|-|-|-| 
+|Answers of one user to a specific questionnaire|Get all the saved answers given with a specific username for a specific questionnaire|-|-|-|-| 
 
 ## API design
 
