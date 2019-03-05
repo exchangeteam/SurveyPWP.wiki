@@ -251,6 +251,7 @@ You can get a maximum of 13.5 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
+You can reach the hypermedia API documentation by clicking [here](https://app.apiary.io/surveypwp/editor)
 
 
 ## REST conformance
