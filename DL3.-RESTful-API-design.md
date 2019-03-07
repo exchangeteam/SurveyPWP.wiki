@@ -326,8 +326,10 @@ Now, we can conclude justifications on our API following these rules.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| ## 
+| Discussion on the deadline | Everyone | 1 hour | 
+| RESTful API design | Mengnanlan Peng | 0.5 hour |
+| State Diagram | Mengnanlan Peng | 1 hour | 
+| Uniform Interface | Berke Esmer & Zifan Xiao | 0.5 hour | 
+| API Design documentation | Mengnanlan Peng & Zifan Xiao | 5 hours | 
+| REST conformance | Berke Esmer | 1.5 hours |
+| API Design documentation review | Everyone | 1.5 hours |
