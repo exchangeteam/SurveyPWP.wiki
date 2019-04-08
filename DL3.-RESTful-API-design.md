@@ -317,8 +317,8 @@ Now, we can conclude justifications on our API following these rules.
    * If one wants to see particular questionnaire, should follow the URI, _**api/questionnaires/{questionnaire_id}/**_
    * If one wants to see all questions of a questionnaire, can go to _**/api/questionnaires/{questionnaire_id}/questions/**_
  - In order to reach every resource, a client has to use HTTP requests. In our API, method GET is used for retrieving the resource's current state, method POST is used to create new state in collection, method PUT is used to edit a state and method DELETE is used to remove the state from collection. Our API communicates with the clients through predefined _**uniform interface**_. Some examples are as following,
-   * One can use POST method for the questionnaire collection resources in order to create a new questionnaire.
-   * One can use DELETE method for a question item in order to remove the question from application.
+   * One can use **POST** method for the questionnaire collection resources in order to create a new questionnaire.
+   * One can use **DELETE** method for a question item in order to remove the question from application.
  - Our API does not store any state in its database. It deals with every requests in isolation. Neither previous actions nor possible actions do not affect the behavior of our API. Thus, our API has _**statelessness**_ property. As an example,
    * One can first delete a questionnaire and then create it as same again. Since the application does not store any state, it will be considered as new.
  - Lastly, every resource of our API is connected to other resources through link relations. This is also can be justified using our state diagram. No resources or states are kept isolated from others and one can reach to a state by using the link relations provided by our API. Thus our API also has _**connectedness**_ property. 
@@ -342,3 +342,4 @@ Now, we can conclude justifications on our API following these rules.
 | API Design documentation | Mengnanlan Peng & Zifan Xiao | 7 hours | 
 | REST conformance | Berke Esmer | 2.5 hours |
 | API Design documentation review | Everyone | 3.5 hours |
+| After meeting review | Everyone | 4 hours |
