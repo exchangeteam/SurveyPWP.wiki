@@ -119,9 +119,9 @@ You can get a maximum of 2.5 points after completing this section.
 | Questionnaire item |  /api/questionnaires/{questionnaire_id}/ | Get one specific questionnaire |
 | Questions in one questionnaire |  /api/questionnaires/{questionnaire_id}/questions/  | Get all of the questions in one specific questionnaire |
 | Question item |  /api/questionnaires/{questionnaire_id}/questions/{question_id}/  | Get one specific question |
-| Answers to one question|  /api/questionnaires/{questionnaire_id}/question/{question_id}/answers/  | Get all of the answers of one specific question|
+| Answers to one question|  /api/questionnaires/{questionnaire_id}/questions/{question_id}/answers/  | Get all of the answers of one specific question|
 | Answers of one user to a specific questionnaire|  /api/questionnaires/{questionnaire_id}/answers/{username}/  | Get all of the answers of one user to one specific questionnaire|
-| Answer item|  /api/questionnaires/{questionnaire_id}/question/{question_id}/answers/{answer_id}/  | Get one specific answer|
+| Answer item|  /api/questionnaires/{questionnaire_id}/questions/{question_id}/answers/{answer_id}/  | Get one specific answer|
 
 
 
