@@ -209,8 +209,8 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Discuss on deadline|everyone|3 hours| 
+|Lists of implemented resources|Berke Esmer|2 hours| 
+|Resources implementation|Mengnanlan Peng|9 hours| 
+|API testing|Zifan Xiao|9 hours| 
+|Documentation|Berke Esmer|4 hours| 
