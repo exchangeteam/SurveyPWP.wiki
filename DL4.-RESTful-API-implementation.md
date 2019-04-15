@@ -214,4 +214,4 @@ In this section you can get a maximum of <strong>14</strong> points:
 |Resources implementation|Mengnanlan Peng|9 hours| 
 |API testing|Zifan Xiao|9 hours| 
 |Documentation|Berke Esmer|4 hours|
-|Deployment on Heroku|5 hours| 
+|Deployment on Heroku|Berke Esmer|5 hours| 
