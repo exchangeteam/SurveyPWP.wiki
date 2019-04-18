@@ -138,6 +138,13 @@ You can get a maximum of 2.0 points in this section:
 
 You can check our use case diagram by clicking [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/UML.pdf)
 
+Description:
+1. For authors of questionnaire, they can use functions like 'create questionnaire' and 'create question' to create a new questionnaire and question, which means the users can use POST of API to create something new for resources 'QuestionnaireCollection' and 'QuestionCollection'. And if the users want to create new questions, there should be an existing questionnaire.
+2. For authors, if they want to edit/delete their own questionnaire and questions by useing functions 'edit/delete questionnaire' and 'edit/delete question', they can use PUT/DELETE of API to do that, the relevant resources are 'questionnaire item' and 'question item'. And the precondition should be like that there is an existing questionnaire and question.
+3. For responders, they can use function 'Answer question' to submit their answers to one question, which means they will use POST of API to add a new item for resource 'Answers To One Question'. The precondition should be like that there is an existing question.
+
+
+
 
 
 ## Client design
