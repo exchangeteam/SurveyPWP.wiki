@@ -136,6 +136,8 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
+You can check our use case diagram by clicking [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/UML.pdf)
+
 
 
 ## Client design
