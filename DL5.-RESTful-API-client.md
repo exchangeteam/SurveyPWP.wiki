@@ -59,9 +59,12 @@ You must provide a description of the application. You must clarify which are th
 
 ---
 
-Survey PWP is an application where people can create the best survey they need in just a couple of minutes. Using Survey PWP, one can create questionnaires for a specific topic, and add questions to it easily. After finalizing the survey, sharing it with friends is also possible. One can share a questionnaire by sharing the link of questionnaire after creation. 
-Also, Survey PWP enables its users to see the outcome of the survey. It displays all the answers given to questions in a questionnaire. In addition, one can query a person by typing his/her username to see what answers are given by this particular user to a specific questionnaire.
-Our application makes collecting the the opinions of people relatively easy. It enhances the experience of creating questions and simplifies the process. This is why, it would never let its users down :)
+Survey PWP is an application where people can create the best survey they need in just a couple of minutes. Using Survey PWP, one can create questionnaires for a specific topic, and add questions to it easily. After finalizing the survey, sharing it with friends is also possible. One can share a questionnaire by sharing the link of questionnaire after creation.   
+
+Also, Survey PWP enables its users to see the outcome of the survey. It displays all the answers given to questions in a questionnaire. In addition, one can query a person by typing his/her username to see what answers are given by this particular user to a specific questionnaire.  
+
+Our application makes collecting the the opinions of people relatively easy. It enhances the experience of creating questions and simplifies the process. This is why, it would never let its users down :)  
+
 Survey PWP enables its users to,
 - Create a questionnaire in just a couple of minutes
 - Add questions to a questionnaire in a fairly simple fashion
