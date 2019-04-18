@@ -139,9 +139,11 @@ You can get a maximum of 2.0 points in this section:
 You can check our use case diagram by clicking [here](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/UML.pdf)
 
 Description:
-1. For authors of questionnaire, they can use functions like 'create questionnaire' and 'create question' to create a new questionnaire and question, which means the users can use POST of API to create something new for resources 'QuestionnaireCollection' and 'QuestionCollection'. And if the users want to create new questions, there should be an existing questionnaire.
-2. For authors, if they want to edit/delete their own questionnaire and questions by useing functions 'edit/delete questionnaire' and 'edit/delete question', they can use PUT/DELETE of API to do that, the relevant resources are 'questionnaire item' and 'question item'. And the precondition should be like that there is an existing questionnaire and question.
-3. For responders, they can use function 'Answer question' to submit their answers to one question, which means they will use POST of API to add a new item for resource 'Answers To One Question'. The precondition should be like that there is an existing question.
+1. For authors of questionnaire, they can use functions like 'create questionnaire' and 'create question' to create a new questionnaire and question, which means the users can use POST method of API to create something new for resources 'Questionnaire Collection' and 'Question Collection'. And if the users want to create new questions, there should be an existing questionnaire.
+2. For authors, if they want to edit/delete their own questionnaire and questions by using functions 'edit/delete questionnaire' and 'edit/delete question', they can use PUT/DELETE methods of API to do that, the relevant resources are 'Questionnaire item' and 'Question item'. And the precondition should be like that there is an existing questionnaire and question.
+3. For responders, they can use function 'Answer question' to submit their answers to one question, which means they will use POST method of API to add a new item for resource 'Answers To One Question'. The precondition should be like that there is an existing question.
+4. For responders, they can use function 'Edit/Delete answer' to manage their answers to questions, which means they will use PUT/DELETE methods of API to edit/delete an item in resource 'Answer item'. The precondition should be like that there is an existing answer.
+5. For all users, they can retrieve all the results in one questionnaire and all the answers of one user to one particular questionnaire, which means they will use GET method of API to get the data from reource 'Answer of one user to one questionnaire'.
 
 
 
