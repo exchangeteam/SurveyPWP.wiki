@@ -70,14 +70,13 @@ Survey PWP enables its users to,
 - Add questions to a questionnaire in a fairly simple fashion
 - Share the questionnaire by only a link given after creation of the questionnaire
 - Display all the answers given to a question
-- Display all the answers given to a questionnaire
 - Query the answers given by a specific user to a questionnaire
 
 Our application relies on a RESTful API which is also called SurveyPWP API. In order to provide the functionalities above, the application makes use of,
 - GET/POST methods of the questionnaire collection resource. By GET, it enables a user to display questionnaires. By POST, it enables user to create a questionnaire.
 - GET/POST methods of the questions in one questionnaire collection resource. By GET, it enables a user to display questions in a questionnaire. By POST, it enables user to create a question for a questionnaire.
 - PUT/DELETE methods of the questionnaire item resource and question item resource. By PUT, it enables a user to edit his questionnaire or question. By DELETE, it enables a user to delete existing survey.
-- GET/POST methods of the answer to one question resource. By GET, it enables a user to see answers given to a question By POST, it enables a user to send a new answer.
+- GET/POST methods of the answer to one question resource. By GET, it enables a user to see answers given to a question. By POST, it enables a user to send a new answer.
 - GET method of the answers of one user resource. In this manner, it enables a user to see all the answers given to a questionnaire by a specific user.
 
 ---
