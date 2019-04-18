@@ -303,7 +303,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Client application description | Berke Esmer | 1.5 hour | 
-|||| 
+| Functional requirements & Use case diagram | Mengnanlan Peng | 2 hours | 
 |||| 
 |||| 
 |||| 
