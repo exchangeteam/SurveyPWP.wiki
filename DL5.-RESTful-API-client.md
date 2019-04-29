@@ -186,6 +186,27 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+* SurveyPWP Homepage
+![Homepage](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/1_surveypwp_homepage.png)
+
+* Questionnaire Form
+![Questionnaire Login](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/2_questionnaire_login.png)
+
+* Answer Form
+![Answer Login](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/3_answer_login.png)
+
+* Create Questionnaire
+![Questionnaire creation](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/4_create_questionnaire.png)
+
+* Answer a questionnaire
+![Answer](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/5_answer_questionnaire.png)
+
+* Edit a questionnaire
+![Edit questionnaire](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/6_edit_questionnaire.png) 
+
+* Edit a question
+![Edit question](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/7_edit_question.png)
+
 ### Screen workflow
 
 ---
