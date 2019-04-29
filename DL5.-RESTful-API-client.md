@@ -244,6 +244,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+![Screen workflow](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/screen_workflow.png)
+
 ## Client implementation
 
 ---
