@@ -322,11 +322,35 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+* Questionnaire Login
+![Questionnaire Login](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/questionnaire_login.PNG)
+
+* Answer Login
+![Answer Login](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/answer_login.PNG)
+
+* Questionnaire Form
+![Questionnaire Form](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/questionnaire_form.PNG)
+
+* Edit Questionnaire
+![Edit questionnaire](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/edit_questionnaire.PNG)
+
+* Edit Question
+![Edit question](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/edit_question.PNG)
+
+* Answer Form
+![Answer Form](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/answer_form.PNG)
+
+* Display Answers
+![Display Answers](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/display_answers.PNG)
+
+* Edit Answer
+![Edit Answer](https://github.com/exchangeteam/SurveyPWP/blob/master/resources/deadline5/Screenshots/edit_answer.PNG)
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Client application description | Berke Esmer | 1.5 hour | 
 | Functional requirements & Use case diagram | Mengnanlan Peng | 2 hours | 
 | Client Design - GUI Layout | Berke Esmer | 5 hours | 
-|||| 
-|||| 
+| Screen Workflow | Berke Esmer | 3 hours | 
+| Screenshots | Berke Esmer | 0.5 hours | 
