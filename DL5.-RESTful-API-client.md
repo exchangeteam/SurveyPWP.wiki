@@ -354,3 +354,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 | Client Design - GUI Layout | Berke Esmer | 5 hours | 
 | Screen Workflow | Berke Esmer | 3 hours | 
 | Screenshots | Berke Esmer | 0.5 hours | 
+| Web client Developing| Zifan Xiao| 30 hours |
+| Client testing | Mengnanlan Peng & Berke Esmer| 1 hour |
+| Bug fixing | Zifan Xiao & Mengnanlan Peng| 4 hours |
+| Android app developing (Extra work)| Berke Esmer | 30 hours|
