@@ -267,8 +267,8 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| Future Work | everyone | 0.5 hour | 
+| Lessons learnt | everyone | 0.5 hour | 
+| Comments about the project | everyone | 0.5 hour | 
+| Comments about the course | everyone | 0.5 hour| 
 |||| 
