@@ -72,8 +72,7 @@ It is compatible between Android API 23 and API 28. (Version Android 6.0 to Andr
 ## APK and Android Repository
 You can find the APK file of application [here](https://github.com/exchangeteam/SurveyPWP/blob/master/SurveyPWP_EXTRA.apk)
 
-Also, the repository of the application is [here]
-(https://github.com/exchangeteam/surveypwp_android)
+Also, the repository of the application is [here](https://github.com/exchangeteam/surveypwp_android)
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
