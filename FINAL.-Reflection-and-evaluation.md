@@ -178,6 +178,13 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+We think our project has a clear and meaningful structure and the implementation of API and clients is correct and good. The easiest part was the design of the database, with the clear understanding of our resources, the database was formed and tested quickly. 
+
+The design of the whole project and the API was difficult. In the beginning we planned to have a complicated project which cost us long time to figure out the correct structure of our project and the connections between the resources. 
+
+The implementation of API was a hard work, but thanks to the guidance from exercises and examples, we finished this part without too many problems. The implementation of clients cost a lot of time, which was difficult too, but we really learnt a lot from this part and we enjoyed this process.
+
+
 
 
 ## Comments about the course
