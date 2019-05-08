@@ -77,7 +77,19 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
+For our API and client, we could add new features that are useful. These features are listed below,
 
+**1. Login & Registration: **In our current application, a user can answer questionnaire by only typing his/her username. This is a simple way of recognizing the user but it is not very efficient. We could create a user database and store username, password and possible several other information of the user. This also requires creating a registration phase by getting input of username, password and email. In addition, in order to enhance security of account, an email confirmation cycle can also be implemented using existing frameworks such as Firebase Authentication or Amazon Authentication Service.
+
+**2. Session:** Also, we can use sessions in the client that can hold the user logged in to the system. This way, user's information would be stored in his browser cookies during his browsing through API calls. No re-login would be required to do further actions until the user signs out.
+
+**3. Multiple Question Types:** In our current application, we can only create questions of type string. This is an okay approach but in some cases, it might not be enough. For example, a user might want to create a question with an image to make it more descriptive. Adding questions with multimedia is a feature that has to exist in the application. This can be implemented a multimedia database with the id of the content and the link where it is stored. Also, we need to add this object to the answer table. In addition, this feature requires implementing new functions in the API to process the incoming multimedia.
+
+**4. Multimedia Answer Types:** Currently, a user can only respond a question by typing a string content. This is also okay but in some cases, it might be useful to get input as images, videos or even audio files. This is why we can add multimedia answer content feature into our application. A user should be able to answer a question by posting an image, video or audio file. This would require a lot of work in both API and client sides.
+
+**5. Multiple Answer Types:** Also, we can improve our API by supporting multiple choice (TRUE / FALSE) and checkbox answers. For example, if someone is planning a trip and asking his/her friends available dates, one option might not be enough. The friends should be able to select multiple date options. Also, they can check what staff they are going to bring using the check boxes.
+
+**6. User Interface of Client:** The user interface of the client is currently very simple. This is because, we just wanted to show that our API and client are working together successfully. But in the real world, this user interface does not look very appealing. We can design a more good looking client that can attract users to use the application. This is also valid for our Android application.
 
 
 ## Lessons learnt
