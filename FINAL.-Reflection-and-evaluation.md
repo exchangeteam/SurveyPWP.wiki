@@ -79,7 +79,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: *Write here your text*
 For our API and client, we could add new features that are useful. These features are listed below,
 
-**1. Login & Registration: **In our current application, a user can answer questionnaire by only typing his/her username. This is a simple way of recognizing the user but it is not very efficient. We could create a user database and store username, password and possible several other information of the user. This also requires creating a registration phase by getting input of username, password and email. In addition, in order to enhance security of account, an email confirmation cycle can also be implemented using existing frameworks such as Firebase Authentication or Amazon Authentication Service.
+**1. Login & Registration:** In our current application, a user can answer questionnaire by only typing his/her username. This is a simple way of recognizing the user but it is not very efficient. We could create a user database and store username, password and possible several other information of the user. This also requires creating a registration phase by getting input of username, password and email. In addition, in order to enhance security of account, an email confirmation cycle can also be implemented using existing frameworks such as Firebase Authentication or Amazon Authentication Service.
 
 **2. Session:** Also, we can use sessions in the client that can hold the user logged in to the system. This way, user's information would be stored in his browser cookies during his browsing through API calls. No re-login would be required to do further actions until the user signs out.
 
