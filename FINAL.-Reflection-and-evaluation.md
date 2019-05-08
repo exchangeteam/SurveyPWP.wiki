@@ -129,6 +129,15 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
+1.	It’s easy to make a complex plan about the project which includes lots of parameters and attributes, but it’s hard to achieve all the goals in the beginning. Some simple actions need many complicated steps to finish, so we should start with some simple structures.
+2.	We learnt the completed structure of one software production, from the backend to the client. The first thing we learnt is the essence of ‘url’ and how to form some connections and reactions between backend and client by using ‘flask’.
+3.	In terms of backend, we learnt how to build and process database by using Python and how to use unit test to check the correctness of the model of database.
+4.	In terms of API design, we learnt how to determine the resources and actions according to our database and make the clear and meaningful documentation of API.
+5.	We learnt about how to implement our Restful API with flask in Python and how to return relevant and correct warns if there is something wrong.
+6.	The implementation of backend and client improve our familiarity of Python.
+7.	In terms of client, we learnt about how to build clients by using React and Android. In the implementation of web client, we learnt about some new knowledge like CORS, which was used to solve the problems in response. In addition, we learnt about how to deploy our client.
+8.	During the whole project, we learnt how to work as a team and how to solve all the obstacles we’ve met.
+
 
 
 
