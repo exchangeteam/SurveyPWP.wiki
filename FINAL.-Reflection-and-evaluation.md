@@ -207,6 +207,12 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+We think Programmable Web Project is overall a good course. It teaches every side of an application, in which it enhances us to become a Full-Stack Software developer.
+
+Throughout the course, we liked the teaching material shared with us. They were a lot useful during our implementation. From the 1st until the last phase, they gave us all the clues we needed. Also, the example questions given as exercises are useful. We learnt a lot by solving them.
+
+We think that the only problem was the meeting after the deadlines. After each deadline, there was almost 15 days of seperatation between the deadline and the meeting. This has caused some problems in the next phases because we had to fix some missing parts while doing the new phase. It could be better if we can get feedback in the first week after the deadline. In this way, we can start the next phase with a corrected version of our implementation. We wouldn't have to correct it on the way.
+
 # Project management
 ---
 <details>
